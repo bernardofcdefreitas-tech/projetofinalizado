@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto HTML e CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../Global.css">
+
+</head>
+
+<body>
+<header class="header">
+    <h1>Página inicial</h1>
+    <nav class="nav-paginas">
+        <a class="cadastro" href="./Cadastro/Cadastro.html">Cadastro</a> 
+        <a href="Detalhes/Detalhes.html">Detalhes</a> 
+        <a href="./EsqueceuSenha/EsqueceuSenha.html">Esqueceu Senha</a>
+        <a href="./Listagem/Listagem.html">Listagem</a>
+        <a href="./Login/Login.html">Login</a>
+        <a href="./Resumo/Resumo.html">Resumo</a>
+
+    </nav>
+
+    <figure>
+        <img src="./imagens/logo/logosodalacoste.png" alt="Logo da Lacoste" width="500">
+    </figure>
+</header>
+    
+ <footer class="footer">
+        <h2>links uteis</h2>
+        <p>
+            <a class="a-footer "
+                href="https://www.lacoste.com/br/lacoste/explorar/tendencia/emerging-from-summer/?utm_source=google&utm_medium=cpc&utm_campaign=[Raccoon][BR][S][Institucional]Puro&utm_content=Puro&utm_term=Emmerging_From_Summer&gad_source=1&gad_campaignid=18592045191&gbraid=0AAAAAC55wIRgpqp60xq7KUtwc4A_FBmD2&gclid=CjwKCAjw2rrQBhBuEiwAarLWHZD7PGI2X2ob_pnYi6LVXXKB1vIR4zHLP5dWoTC4S2VrRuzx1gtvWRoCuI0QAvD_BwE">
+            Lacoste</a>
+        </p>
+        <p>feito para atividade do curso de front-end Sem fins comercias </p>
+    </footer>
+    
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at top, #00a84b 0%, transparent 35%),
+        linear-gradient(180deg,
+            #007a36 0%,
+            #005c29 45%,
+            #003d1c 75%,
+            #001f0e 100%);
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.header-1 {
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.nav-paginas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+
+/* CARD */
+.card-produto {
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 40px auto;
+
+
+    border-radius: 10px;
+    padding: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 4px 10px rgba(17, 0, 0, 0.863);
+}
+
+.header-2 {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* INFORMAÇÕES */
+.info-produto {
+    width: 500px;
+}
+
+.info-produto h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.info-produto {
+    color: #faf9f9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+.div-bone {
+    
+    display: flex;
+    max-height: 300px;
+    padding: 15px;
+    width: 100%;
+    height: 20vh;
+    background-image: url(../imagens/produtos/bonesport-preto.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+/* TABELA */
+.tabela {
+    
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+td {
+    font-weight: bold;
+    border: 1px solid #ccc;
+    padding: 8px;
+    font-size: 14px;
+    background:
+        radial-gradient(circle at top, #00a84b 0%, transparent 35%),
+        linear-gradient(180deg,
+            #007a36 0%,
+            #005c29 45%,
+            #003d1c 75%,
+            #001f0e 100%);
+
+}
+
+footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+}
+
+/* PREÇO */
+.preco {
+    color: #fc1004;
+    font-size: 18px;
+}
+
+.preco-antigo {
+    color: #666;
+    text-decoration: line-through;
+
+}
+
+button{
+
+    padding: 14px 28px;
+
+    border: none;
+
+    border-radius: 8px;
+
+     background:
+        radial-gradient(circle at top, #00a84b 0%, transparent 35%),
+        linear-gradient(180deg,
+            #007a36 0%,
+            #005c29 45%,
+            #003d1c 75%,
+            #001f0e 100%);
+
+    color: #f7faf8;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+
+    transform: scale(1.05);
+    background: #d9ffe6;
+    color: green;
+}
+
+@media (min-width: 767px) and (max-width:1025px){
+
+    .div-bone{
+
+        width: 180px;
+    }
+
+    .tabela{
+
+        width: 250px;
+
+        font-size: 0.9rem;
+    }
+
+    .h2{
+
+        font-size: 2rem;
+    }
+
+    .card-produto{
+
+        padding: 30px;
+    }
+
+}
+
+@media (min-width: 768px) and (min-width: 1920px){
+
+    .div-bone{
+
+        width: 280px;
+    }
+
+    .tabela{
+
+        width: 400px;
+
+        font-size: 1rem;
+    }
+
+    .h2{
+
+        font-size: 3rem;
+    }
+
+    .card-produto{
+
+        max-width: 1400px;
+
+        padding: 50px;
+    }
+
+    .conteudo{
+
+        gap: 60px;
+    }
+
+}
+
+</body>
+
+</html>
